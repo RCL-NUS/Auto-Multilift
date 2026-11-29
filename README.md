@@ -8,6 +8,7 @@ The **Auto-Multilift** is a novel learning framework for cooperative load transp
 
 
 Please find out more details in our paper: "Auto-Multilift: Distributed Learning and Control for Cooperative Load Transportation With Quadrotors" [arXiv](http://arxiv.org/abs/2406.04858)
+
 For a more principled distributed learning method through ADMM, kindly refer to https://github.com/BinghengNUS/DiffCoord
 
 ## Table of contents
